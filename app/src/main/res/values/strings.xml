@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Maze Game</string>
+    <string name="instructions">Reach the exit (room value 0).\nGreen button = open door.\nGray button = wall / no door.</string>
+    <string name="start">Start</string>
+    <string name="resume">Resume</string>
+    <string name="up">Up</string>
+    <string name="down">Down</string>
+    <string name="left">Left</string>
+    <string name="right">Right</string>
+    <string name="you_win">You win!</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_menu">Back to Menu</string>
+</resources>
